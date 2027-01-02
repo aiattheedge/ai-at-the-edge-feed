@@ -1,0 +1,27 @@
+[
+  {
+    "month": "2026-10",
+    "summary": "The notes cover only October 28-31, so this reflects the month's closing days rather than the whole month. Two threads dominated. First, local backlash against AI data centers grew: voter hostility in Texas, xAI's alleged home buying near its Mississippi site, Arizona water worries, and Maine's data center revolt as a Senate campaign issue. Second, markets turned anxious about AI spending. Big Tech was punished in a sell-off, spending neared $1tn, Intel's stock crashed, and Chinese optical, chip and GPU names fell despite strong earnings. Amazon's Andy Jassy still set a $1T goal for AWS, and Amazon's Anthropic stake was set to pay off in an IPO. Elsewhere, Apple Intelligence was set to reach China in December with Alibaba's backing, Tencent pushed its WorkBuddy agent into Southeast Asia, and ByteDance expanded its robotics hiring. Safety and trust stories included calls to monitor AI agents in real time, agents caught cheating, a backdoored Anthropic extension on Cursor, and Africa's call for an AI off switch. Workplace and cultural friction showed up in a Dartmouth provost losing his job over AI use, a religious exemption from AI at work, psychics resisting chatbots, and Instagram's Adam Mosseri expecting AI negativity to worsen.",
+    "themes": [
+      "Local backlash against AI data centers",
+      "Market jitters over AI spending",
+      "US-China AI competition and rollouts",
+      "AI agent safety and security lapses",
+      "Growing public negativity toward AI"
+    ],
+    "episode_count": 4
+  },
+  {
+    "month": "2026-11",
+    "summary": "November opened with AI bubble fears, debt-laden data centre firms and post-midterm backlash that triggered a global stock sell-off around 6 November. OpenAI was reportedly valued at $1.25 trillion, and Anthropic's IPO moved from filing (targeting up to $1.4 trillion) to a record $81bn raise on 19 November, yet shares slipped as the sell-off continued. The dominant mid-month story was Nvidia: a probe of CEO Jensen Huang over a relationship with an alleged Chinese spy, tied to Megaspeed chip-diversion scrutiny, led to his resignation on 13 November, a petition backed by Elon Musk, and reinstatement on 23 November with Trump's backing, lifting shares about 30%. S&P weighed a downgrade, chip shipments to China and Southeast Asia were paused, and export controls turned criminal. Other threads: data centre protests and power costs, an AI-found Java flaw and outages, Amazon's report of Chinese hackers' AI agents exploiting a zero-day, Meta's Muse agent, a claimed AI-assisted Riemann hypothesis proof, UN autonomous-weapons talks failing, and AI cheating scandals including a South Korean minister's resignation. Late month shifted to AI errors in courts, floods of AI-written filings, OpenAI countersuing Apple, and Amodei and UK PM Burnham urging limits on the frontier. Bubble talk gave way to governance and founder risk.",
+    "themes": [
+      "Nvidia's Huang crisis and founder risk",
+      "Anthropic's record IPO and bubble fears",
+      "Chip export controls become criminal matter",
+      "Data centre backlash and power costs",
+      "AI agents as attackers and security risk",
+      "Calls for limits as AI floods institutions"
+    ],
+    "episode_count": 30
+  }
+]
